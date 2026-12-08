@@ -1,0 +1,299 @@
+/* التنسيق العام */
+:root {
+    --primary: #8f285f;
+    --primary-dark: #642044;
+    --accent: #d94b86;
+    --background: #fff7fa;
+    --surface: #ffffff;
+    --soft-pink: #fce5ef;
+    --text: #352532;
+    --muted: #715d6b;
+    --border: #efd2df;
+    --shadow: 0 8px 24px rgba(100, 32, 68, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    direction: rtl;
+    text-align: right;
+    line-height: 1.9;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+/* رأس الصفحة */
+.site-header {
+    color: white;
+    background: linear-gradient(135deg, #642044, #a63870 65%, #d94b86);
+    padding: 48px 18px 34px;
+    text-align: center;
+}
+
+.header-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: #ffe3ef;
+    font-size: 14px;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: clamp(30px, 5vw, 46px);
+    line-height: 1.4;
+}
+
+.subtitle {
+    margin: 8px 0 22px;
+    color: #fff0f6;
+    font-size: 17px;
+}
+
+.student-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 28px;
+    margin: 18px 0 24px;
+}
+
+.student-info p {
+    margin: 0;
+}
+
+.student-info strong {
+    color: #ffe0ed;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 17px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 30px;
+    transition: background-color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+/* محتوى الصفحة */
+main {
+    width: min(900px, 92%);
+    margin: 30px auto;
+}
+
+.welcome-panel,
+.content-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow);
+}
+
+.welcome-panel {
+    text-align: center;
+    background: linear-gradient(135deg, #fff, #fff0f6);
+}
+
+h2 {
+    color: var(--primary-dark);
+    font-size: 24px;
+    margin: 0 0 14px;
+    padding-right: 12px;
+    border-right: 5px solid var(--accent);
+}
+
+.welcome-panel h2 {
+    border: 0;
+    padding: 0;
+    margin-bottom: 5px;
+}
+
+h3 {
+    color: var(--primary);
+    font-size: 19px;
+    margin: 24px 0 8px;
+}
+
+p {
+    margin-top: 8px;
+}
+
+strong {
+    color: var(--primary);
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+button {
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    background: var(--primary);
+    border: 0;
+    border-radius: 9px;
+    padding: 11px 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #f2a6c5;
+    outline-offset: 3px;
+}
+
+.secondary-button {
+    color: var(--primary-dark);
+    background: var(--soft-pink);
+    border: 1px solid var(--border);
+}
+
+.secondary-button:hover {
+    color: white;
+    background: var(--accent);
+}
+
+.welcome-message {
+    min-height: 28px;
+    color: var(--primary-dark);
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+/* الجدول */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 18px 0;
+}
+
+table {
+    width: 100%;
+    min-width: 520px;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    border: 1px solid var(--border);
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    color: var(--primary-dark);
+    background: var(--soft-pink);
+}
+
+tbody tr:nth-child(even) {
+    background: #fff9fc;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+.references-list a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.references-list a:hover {
+    text-decoration: underline;
+}
+
+/* تذييل الصفحة */
+footer {
+    color: white;
+    background: #462039;
+    text-align: center;
+    padding: 20px 15px;
+    margin-top: 35px;
+}
+
+footer p {
+    margin: 3px 0;
+}
+
+.footer-note {
+    color: #f5dce8;
+    font-size: 13px;
+}
+
+/* تحسين العرض على الشاشات الصغيرة */
+@media (max-width: 600px) {
+    .site-header {
+        padding: 34px 15px 27px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+    }
+
+    main {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    .welcome-panel,
+    .content-card {
+        padding: 18px;
+        border-radius: 12px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+
+    body {
+        font-size: 15px;
+    }
+
+    .button-group button {
+        width: 100%;
+    }
+}
